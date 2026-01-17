@@ -1,14 +1,133 @@
-# A fast, small, safe, gradually typed embeddable scripting language derived from Lua
-#
-# https://github.com/luau-lang/luau
-# https://luau.org/
+local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 
-# Code coverage
-coverage.out
+local Window = Rayfield:CreateWindow({
+	Name = "Linux Of All Script",
+	Icon = 0, -- Icon in Topbar. Can use Lucide Icons (string) or Roblox Image (number). 0 to use no icon (default).
+	LoadingTitle = "Niggas Playground Hub",
+	LoadingSubtitle = "by HyperSkyToxic",
+	ShowText = "Rayfield", -- for mobile users to unhide rayfield, change if you'd like
+	Theme = "Default", -- Check https://docs.sirius.menu/rayfield/configuration/themes
 
-# Profiling
-profile.out
-profile.svg
+	ToggleUIKeybind = "v", -- The keybind to toggle the UI visibility (string like "K" or Enum.KeyCode)
 
-# Time trace
-trace.json
+	DisableRayfieldPrompts = false,
+	DisableBuildWarnings = false, -- Prevents Rayfield from warning when the script has a version mismatch with the interface
+
+	ConfigurationSaving = {
+		Enabled = true,
+		FolderName = nil, -- Create a custom folder for your hub/game
+		FileName = "Script Linux Hub"
+	},
+
+	Discord = {
+		Enabled = false, -- Prompt the user to join your Discord server if their executor supports it
+		Invite = "noinvitelink", -- The Discord invite code, do not include discord.gg/. E.g. discord.gg/ ABCD would be ABCD
+		RememberJoins = true -- Set this to false to make them join the discord every time they load it up
+	},
+
+	KeySystem = false, -- Set this to true to use our key system
+	KeySettings = {
+		Title = "Untitled",
+		Subtitle = "Key System",
+		Note = "No method of obtaining the key is provided", -- Use this to tell the user how to get a key
+		FileName = "Key", -- It is recommended to use something unique as other scripts using Rayfield may overwrite your key file
+		SaveKey = true, -- The user's key will be saved, but if you change the key, they will be unable to use your script
+		GrabKeyFromSite = false, -- If this is true, set Key below to the RAW site you would like Rayfield to get the key from
+		Key = {"Hello"} -- List of keys that will be accepted by the system, can be RAW file links (pastebin, github etc) or simple strings ("hello","key22")
+	}
+})
+
+local MainTab = Window:CreateTab("Home", nil) -- Title, Image
+local MainSection = MainTab:CreateSection("Main")
+
+Rayfield:Notify({
+	Title = "You Have SucessFully Executed Our Script",
+	Content = "We Tryied Our Best To Made This!",
+	Duration = 4,
+	Image = nil,
+})
+
+local MainTab = Window:CreateTab("dahood", nil) -- Title, Image
+local MainSection = MainTab:CreateSection("Main")
+
+local Button = MainTab:CreateButton({
+	Name = "Xk5ng gui",
+	Callback = function()
+		script_key = "trial"
+
+		getgenv()._Stando = {
+			UiSize = 1, -- 1 is default, for mobile user set the number to 0.5 or 0.6
+			Discord = "discord.gg/msgabv2t9Q",
+			Vanity = "discord.gg/stando",
+			Update = "Join the main discord server to get latest update.",
+			Warning = "If you pay for this script you get scammed.",
+			Execute = "To execute this script you need to copy all of this. if you only execute the loadstring its gonna kick you. and do NOT edit '_Stando' its gonna kick you. Understand? good boy :3"
+		}loadstring(game:HttpGet("https://xk5ng.github.io/XK5NG"))()
+	end
+})
+
+local Button = MainTab:CreateButton({
+	Name = "Mooze",
+	Callback = function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/Perfectionsthegoat/traced-mooze/main/traced%20mooze"))()
+	end
+})
+
+local Button = MainTab:CreateButton({
+	Name = "Cysense",
+	Callback = function()
+		loadstring(game:HttpGet("https://api.luarmor.net/files/v3/loaders/606b846e88998801018fae498b9b8a3c.lua"))()
+	end
+})
+
+local Button = MainTab:CreateButton({
+	Name = "Skido",
+	Callback = function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/yuvic123/SKIDO-V3/refs/heads/main/Skido-3.4"))()
+	end
+})
+
+local Button = MainTab:CreateButton({
+	Name = "Tbo",
+	Callback = function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/cool5013/TBO/main/TBOscript"))();
+	end
+})
+
+local Button = MainTab:CreateButton({
+	Name = "Elisium.lol",
+	Callback = function()
+		loadstring(game:HttpGet("https://api.getpolsec.com/scripts/hosted/06fced667fcef9952691b90e3814620a189da8ea057037ae89f8acbfc37bbf51.lua"))()
+	end
+})
+
+local Button = MainTab:CreateButton({
+	Name = "Trust",
+	Callback = function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/Mc4121ban/skidscript/refs/heads/main/trust.lua"))()
+	end
+})
+
+local MainTab = Window:CreateTab("Rivals", nil) -- Title, Image
+local MainSection = MainTab:CreateSection("Main")
+
+local Button = MainTab:CreateButton({
+	Name = "LinuxHub",
+	Callback = function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/awakeningswifters/LexusHubLoader/refs/heads/main/Loader.lua"))()
+	end
+})
+
+local Button = MainTab:CreateButton({
+	Name = "z3usHub",
+	Callback = function()
+		loadstring(game:HttpGet("https://raw.githubusercontent.com/blackowl1231/Z3US/refs/heads/main/main.lua"))()
+	end
+})
+
+local Button = MainTab:CreateButton({
+	Name = "SolunaHub",
+	Callback = function()
+		loadstring(game:HttpGet("https://soluna-script.vercel.app/main.lua",true))()
+	end
+})
